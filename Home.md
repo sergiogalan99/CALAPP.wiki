@@ -1,4 +1,4 @@
-#  Calamonte Ciudad Amiga
+#  CALAPP
 ### Proyecto a entregar 
 Mi aplicación será un entorno de imperfecciones, el cual contará con un nativo que será la cámara y un API (mapa).
 
