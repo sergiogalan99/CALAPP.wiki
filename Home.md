@@ -26,10 +26,11 @@ Lo primero que debe aparecer es la posibilidad de ingresar en el sistema con mi 
 Yo como usuario creo una imperfección en la plataforma la cual puede verse por cualquier tipo de persona. Estas imperfecciones irán acompañadas de una imagen(nativo) , mediante foto. Y de un API (mapa)(posibles actualizaciones). 
 Todo esto se guaradara en firebase. Las eliminará el administrador o el propio usuario.
 
-### Posibles actualizaciones 
 * ## HU Crear noticias 03
 Creraré el aparatado de puestos de trabajo. El cual todo usuario puede subir sus puestos y poder ver los del resto de personas. Tambien podrá borrar cada usuario su puesto deseado.
 Todo esto se guaradara en firebase
+
+### Posibles actualizaciones 
 * ## HU Crear noticias 04
 Yo como administrador creo una noticia en la plataforma para satisfacer y dar a conocer las noticias a todo el pueblo
 Se eliminaran automáticamente cuando llegue dicha fecha.
